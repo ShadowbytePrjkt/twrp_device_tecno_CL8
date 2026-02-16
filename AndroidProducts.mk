@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_CL8.mk
+    $(LOCAL_DIR)/pb_CL8.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_CL8-userdebug \
-    twrp_CL8-eng \
-    twrp_CL8-user
+    pb_CL8-userdebug \
+    pb_CL8-eng \
+    pb_CL8-user
